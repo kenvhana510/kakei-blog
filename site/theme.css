@@ -884,6 +884,21 @@ table.cmp td:first-child { font-weight: 700; color: var(--ink); }
   .aff-box, .article .aff-box { padding: 32px 28px 26px; }
   .aff-link { flex: 0 1 320px; }   /* 1 本のときに幅いっぱいの帯にしない（2 本なら横に並ぶ） */
 }
+/* ふるさと納税の記事の「次の一歩」枠（build-site.mjs の furusatoCta）。商品紹介の枠と同じ台紙に、左のテラコッタの罫で区別する。
+   サイト内のシミュレーターは墨の線のボタン（外部へ移らないので ↗ は付けない）、楽天は赤のボタン */
+.article .fcta { border-left: 3px solid var(--accent); }
+.fcta::after { content: "Next step"; }
+.fcta__tool {
+  flex: 1 1 200px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 12px 20px;
+  border: 1.5px solid var(--ink); border-radius: 4px; background: var(--surface); color: var(--ink);
+  font-size: 15px; font-weight: 700; letter-spacing: .06em; line-height: 1.4; text-align: center; text-decoration: none;
+  transition: background-color .2s, color .2s, transform .25s var(--ease);
+}
+.fcta__tool::after { content: "→"; font-weight: 400; transition: transform .3s var(--ease); }
+.fcta__tool:hover { background: var(--ink); color: var(--paper); opacity: 1; }
+.fcta__tool:active { transform: translateY(1px); }
+@media (hover: hover) { .fcta__tool:hover::after { transform: translateX(3px); } }
+@media (min-width: 720px) { .fcta__tool { flex: 0 1 320px; } }
 
 /* ---------- サイドバー（PC だけ） ---------- */
 .side-box { margin: 0 0 40px; padding: 0; background: none; border: 0; border-radius: 0; }

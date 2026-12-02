@@ -27,7 +27,8 @@
       try {
         if (typeof window.gtag !== "function") return;
         var a = ev.currentTarget;
-        window.gtag("event", "aff_click", { shop: a.getAttribute("data-aff") || "", page_path: window.location.pathname, link_text: (a.textContent || "").trim().slice(0, 40) });
+        var box = a.closest ? a.closest("[data-cta]") : null;   // ふるさと納税記事の「次の一歩」枠（top / bottom）。それ以外は "body"
+        window.gtag("event", "aff_click", { shop: a.getAttribute("data-aff") || "", page_path: window.location.pathname, link_text: (a.textContent || "").trim().slice(0, 40), cta_position: box ? box.getAttribute("data-cta") : "body" });
       } catch (e) { /* 何もしない */ }
     });
   }
