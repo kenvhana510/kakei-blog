@@ -23,5 +23,10 @@
   "ryoko/kazoku-ryoko-yasuku": ["furusato/tabemono-igai", "kakei/point-tsukaimichi", "kakei/kurashi-minaoshi"],
   "takuhaishoku/erabikata": ["shokuhin/okome-tsuhan", "kaden/jitan-kaden", "kakei/kurashi-minaoshi"],
   "kaden/jitan-kaden": ["kakei/setsuyaku-dougu", "furusato/kaden", "takuhaishoku/erabikata", "kakei/kurashi-minaoshi"],
-  "kagu/dining-table": ["kakei/kurashi-minaoshi", "kaden/jitan-kaden"]
+  "kagu/dining-table": ["kakei/kurashi-minaoshi", "kaden/jitan-kaden"],
+  "kakei/iryohi-kojo": ["kakei/iryohi-kojo-10man"],
+  "kakei/kakutei-shinkoku": ["kakei/iryohi-kojo-10man"],
+  "kakei/gensen-choshu": ["kakei/iryohi-kojo-10man"],
+  "kakei/kodomo-iryohi": ["kakei/iryohi-kojo-10man"],
+  "kakei/iryohi-kojo-10man": ["kakei/gensen-choshu", "kakei/juminzei", "furusato/kakutei-shinkoku"]
 }
